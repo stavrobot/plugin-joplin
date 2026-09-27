@@ -1,6 +1,7 @@
 {
   "name": "joplin",
   "description": "Manage notes, notebooks, and tags in Joplin.",
+  "summary": "Manage Joplin notes, notebooks and tags",
   "config": {
     "joplin_token": {
       "description": "Joplin API token (from Joplin settings > Web Clipper)",
